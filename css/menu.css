@@ -1,0 +1,132 @@
+/* 1. Menu Hero Section */
+.menu-hero {
+    height: 50vh;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/menu-hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.menu-hero h1 {
+    font-size: 3.5rem;
+    color: #c8a97e;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+/* 2. Menu Page Layout */
+.menu-page {
+    padding: 60px 5%;
+    background-color: #121212;
+    text-align: center;
+}
+
+/* 3. Cards Container (ဘေးတိုက်စီရန် အဓိကနေရာ) */
+.cards {
+    display: flex;         /* ဘေးတိုက်စီမယ် */
+    flex-wrap: wrap;       /* နေရာမဆန့်ရင် အောက်ဆင်းမယ် */
+    justify-content: center; /* အလယ်မှာ စုထားမယ် */
+    gap: 30px;             /* Card တစ်ခုနဲ့တစ်ခု အကွာအဝေး */
+    padding: 40px 20px;
+    max-width: 1200px;     /* Screen အရမ်းကျယ်ရင်လည်း ဘေးကို အရမ်းမပြန့်သွားအောင် */
+    margin: 0 auto;
+}
+
+/* 4. Card Individual Style */
+.card {
+    width: 300px;          /* Card တစ်ခုချင်းစီရဲ့ အကျယ် */
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    text-align: center;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    border-color: #c8a97e;
+    transform: translateY(-10px);
+}
+
+/* 5. Image inside Card */
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #c8a97e;
+    margin-top: 15px;
+}
+
+.card p {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* 6. Responsive Design (ဖုန်းအတွက်) */
+@media (max-width: 768px) {
+    .menu-hero h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;       /* ဖုန်းမှာဆိုရင် Card ကို အပြည့်ပြမယ် */
+        max-width: 350px;
+    }
+    .cards {
+        padding: 20px 10px;
+    }
+}
+.modal {
+    display: none; /* စဖွင့်ချင်း ဖျောက်ထားမယ် */
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    margin: 15% auto;
+    padding: 30px;
+    border: 1px solid #c8a97e;
+    width: 350px;
+    border-radius: 15px;
+    position: relative;
+    color: white;
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px; top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #c8a97e;
+}
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 5px; }
+.form-group select, .form-group input {
+    width: 100%; padding: 10px;
+    background: #333; border: 1px solid #444; color: white;
+}
+
+.confirm-btn {
+    width: 100%; padding: 12px;
+    background: #c8a97e; border: none;
+    font-weight: bold; cursor: pointer;
+}

@@ -1,0 +1,50 @@
+/* Container အတွက် */
+.about-section {
+    padding: 60px 10%;
+    background-color: #121212;
+}
+
+/* Row တစ်ခုချင်းစီအတွက် */
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 80px; /* Row တစ်ခုနဲ့တစ်ခု အကွာအဝေး */
+}
+
+/* စာနှင့် ပုံ အချိုးအစား */
+.about-text, .about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+/* ပုံကို mouse နဲ့ ထိရင် နည်းနည်း ကြီးလာအောင် */
+.about-image img:hover {
+    transform: scale(1.02);
+}
+
+/* --- အဓိက အပိုင်း: တစ်လှည့်စီ ဖြစ်အောင်လုပ်ခြင်း --- */
+/* စုံဂဏန်းဖြစ်တဲ့ Row (2, 4, 6...) တွေမှာ ပုံနဲ့စာကို နေရာပြောင်းမယ် */
+.about-row:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* --- Mobile အတွက် (ဖုန်းနဲ့ကြည့်ရင် အဆင်ပြေအောင်) --- */
+@media (max-width: 768px) {
+    .about-row, .about-row:nth-child(even) {
+        flex-direction: column; /* အပေါ်အောက် ပြန်စီမယ် */
+        text-align: center;
+        gap: 30px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+}
